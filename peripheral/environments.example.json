@@ -1,5 +1,20 @@
 {
   "build": {
+    "infineon": {
+      "python": "/path/to/zephyr/venv/python",
+      "zephyr": "/path/to/workspace/zephyr",
+      "sdk": "/path/to/zephyr-sdk-with-arm-zephyr-eabi"
+    },
+    "renesas": {
+      "python": "/path/to/zephyr/venv/python",
+      "zephyr": "/path/to/workspace/zephyr",
+      "sdk": "/path/to/zephyr-sdk-with-arm-zephyr-eabi"
+    },
+    "espressif": {
+      "python": "/absolute/path/to/venv/python",
+      "zephyr": "/absolute/path/to/workspace/zephyr",
+      "sdk": "/absolute/path/to/zephyr-sdk-with-riscv64-zephyr-elf"
+    },
     "silabs": {
       "python": "/absolute/path/to/venv/python",
       "zephyr": "/absolute/path/to/workspace/zephyr",
@@ -23,6 +38,10 @@
     }
   },
   "load": {
+    "renesas": {
+      "executable": "/path/to/ezFlashCLI/venv/Scripts/python.exe",
+      "arguments": ["-B", "/path/to/peripheral/platforms/renesas-da14695-pro/ezflash_jlink.py", "/path/to/J-Link/JLink_x64.dll"]
+    },
     "silabs": {
       "executable": "/path/to/commander"
     },

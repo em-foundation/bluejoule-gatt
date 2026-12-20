@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
+
+config BOARD_DA14695_DK_PRO
+	select SOC_DA14695

@@ -1,0 +1,5 @@
+{
+  "board": "esp32c6_devkitc/esp32c6/hpcore",
+  "environment": "espressif",
+  "no_sysbuild": true
+}

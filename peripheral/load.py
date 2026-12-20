@@ -1,4 +1,4 @@
-"""Load a board-compatible HEX using native vendor tools (Python 3.10+)."""
+"""Load a board-compatible firmware image using native vendor tools (Python 3.10+)."""
 import argparse
 import json
 from pathlib import Path
@@ -10,7 +10,9 @@ ROOT = Path(__file__).resolve().parent
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('platform', type=lambda value: value.replace(chr(92), '/').rstrip('/').rsplit('/', 1)[-1], choices=sorted(p.name for p in (ROOT/'platforms').iterdir() if p.is_dir()))
-    parser.add_argument('--hex', type=Path, dest='image')
+    image_args = parser.add_mutually_exclusive_group()
+    image_args.add_argument('--hex', type=Path, dest='hex_image')
+    image_args.add_argument('--bin', type=Path, dest='bin_image')
     parser.add_argument('--probe', help='Probe serial number')
     parser.add_argument('--environments', type=Path, default=ROOT/'environments.local.json')
     parser.add_argument('--dry-run', action='store_true')
@@ -18,21 +20,44 @@ def main():
     args = parser.parse_args()
     try:
         platform = json.loads((ROOT/'platforms'/args.platform/'platform.json').read_text())
+        loader = platform['loader']
+        if args.hex_image is not None and loader == 'ezflashcli':
+            raise ValueError('Renesas loading uses --bin for a standalone Zephyr image')
+        if args.bin_image is not None and loader != 'ezflashcli':
+            raise ValueError('--bin is supported only for the eZFlashCLI loader')
         environments = json.loads(args.environments.read_text())
         settings = environments['load'][platform.get('load_environment', platform['environment'])]
         tool = Path(settings['executable']).expanduser().resolve()
+        requested_image = args.hex_image or args.bin_image
         build_root = ROOT/'build'
-        if args.image is None:
+        if requested_image is None:
             build_root = Path(environments.get('build', {}).get(platform['environment'], {}).get('build_root', build_root))
-        default_image = build_root/args.platform/('merged.hex' if platform.get('sysbuild') else 'zephyr/zephyr.hex')
-        image = (args.image or default_image).expanduser().resolve()
+        image_name = 'merged.hex' if platform.get('sysbuild') else 'zephyr/zephyr.hex'
+        if loader == 'ezflashcli':
+            image_name = 'zephyr/zephyr.bin'
+        image = (requested_image or build_root/args.platform/image_name).expanduser().resolve()
         if not tool.is_file():
             raise ValueError(f'Loader executable not found: {tool}')
-        if not image.is_file() or image.suffix.lower() != '.hex':
-            raise ValueError(f'HEX file not found or wrong extension: {image}')
+        image_type = '.bin' if loader == 'ezflashcli' else '.hex'
+        if not image.is_file() or image.suffix.lower() != image_type:
+            raise ValueError(f'{image_type.upper()} file not found or wrong extension: {image}')
         if args.recover and platform['loader'] != 'nrfutil':
             raise ValueError('--recover is supported only for Nordic platforms')
-        if platform['loader'] == 'commander':
+        if loader == 'ezflashcli':
+            if not args.probe:
+                raise ValueError('Renesas loading requires --probe SERIAL to select the J-Link')
+            arguments = settings.get('arguments', [])
+            if not isinstance(arguments, list) or not all(isinstance(arg, str) for arg in arguments):
+                raise ValueError('eZFlashCLI loader arguments must be a list of strings')
+            probe = [str(tool), *arguments, '-j', args.probe]
+            for command in (probe + ['image_flash', str(image)], probe + ['go']):
+                print('Command:', json.dumps(command), flush=True)
+                if not args.dry_run:
+                    result = subprocess.call(command, cwd=ROOT)
+                    if result:
+                        return result
+            return 0
+        if loader == 'commander':
             command = [str(tool), 'flash', '--device', platform['device']]
             if args.probe:
                 command += ['--serialno', args.probe]

@@ -6,8 +6,11 @@ One common Zephyr application implements ordinary BlueJoule-GATT. Platform folde
 
 | Platform argument | Board | Environment key | Loading tool |
 | --- | --- | --- | --- |
+| `esp32-c6` | Espressif ESP32-C6-DevKitC-1-N8 | `espressif` | `west flash` |
+| `infineon-cyw20829` | Infineon CYW920829M2EVK-02 / CYW20829B0LKML | `infineon` | Infineon OpenOCD via KitProg3 |
 | `nrf-52832` | Nordic nRF52 DK / nRF52832 | `nordic` | nrfutil device |
 | `nrf-54l15` | Nordic nRF54L15 DK | `nordic` | nrfutil device |
+| `renesas-da14695-pro` | Renesas DA14695 Development Kit Pro | `renesas` | eZFlashCLI via onboard J-Link |
 | `ti-cc2340r5` | TI LP-EM-CC2340R5 | `ti` | UniFlash DSLite |
 | `sil-efr32xg22e` | Silicon Labs G22E Explorer Kit | `silabs` | Simplicity Commander |
 | `stm-wba55` | ST NUCLEO-WBA55CG | `st` | STM32CubeProgrammer |
@@ -42,6 +45,7 @@ python size.py platforms/nrf-52832 --report all
 | `build.py PLATFORM` | Cleanly regenerate and build the selected Zephyr target; does not flash |
 | `load.py PLATFORM` | Load the existing default build image; does not build |
 | `load.py --hex PATH` | Load an explicit board-compatible HEX from any implementation |
+| `load.py --bin PATH` | Load a standalone Renesas Zephyr BIN with eZFlashCLI |
 | `load.py --probe SERIAL` | Required for Nordic; optional for Silicon Labs/ST; TI uses ccxml instead |
 | `load.py --recover` | Nordic only: erase user nonvolatile memory and remove access protection before loading; stops if recovery fails |
 | `build.py --dry-run` / `load.py --dry-run` | Validate paths and print commands without building, recovering, or flashing |
@@ -57,6 +61,9 @@ Never use a HEX for a different board. Platform selection currently does not val
 Default output root is `build/<platform>/`; a configured `build_root` replaces `build/` for that environment. Only the selected target is regenerated. Generated files are excluded from Git.
 
 - Nordic uses sysbuild: the load image is `merged.hex`; application ELF and HEX are under `peripheral/zephyr/` in the platform output folder.
+- ESP32-C6 uses `zephyr/zephyr.bin` and `zephyr/zephyr.elf`. Use the Zephyr runner from the same environment for flashing. See the [ESP32-C6 platform notes](platforms/esp32-c6/README.md).
+- Infineon CYW20829 uses `zephyr/zephyr_merged.hex`, which includes the boot headers. See the [Infineon platform notes](platforms/infineon-cyw20829/README.md).
+- Renesas DA14695 Pro uses `zephyr/zephyr.bin` and `zephyr/zephyr.elf`. eZFlashCLI writes the QSPI product header. See the [Renesas platform notes](platforms/renesas-da14695-pro/README.md).
 - Other targets use `zephyr/zephyr.hex` and `zephyr/zephyr.elf` in the platform output folder.
 
 load.py follows the configured output root unless `--hex` overrides it. size.py selects the corresponding application ELF. Its default text/data/BSS section totals are useful for comparison; text + data approximates flash and data + BSS approximates RAM. Reserved capacity, partition padding, and runtime stack/heap high-water usage are not fully represented. Zephyr's ROM/RAM reports provide a further breakdown and can differ from the linker's memory-region summary.

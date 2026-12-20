@@ -1,0 +1,53 @@
+/* SPDX-License-Identifier: Apache-2.0 */
+
+/dts-v1/;
+#include <renesas/smartbond/da14695.dtsi>
+
+/ {
+	model = "Renesas DA14695 Development Kit Pro";
+	compatible = "renesas,da14695_dk_pro";
+
+	chosen {
+		zephyr,sram = &sram0;
+		zephyr,flash = &flash0;
+		zephyr,bt-hci = &bt_hci_da1469x;
+	};
+
+	sysclk: system-clock {
+		compatible = "fixed-clock";
+		clock-frequency = <32000000>;
+		#clock-cells = <0>;
+	};
+};
+
+&flash0 {
+	reg = <0x16000000 DT_SIZE_M(4)>;
+};
+
+&rc32m {
+	status = "disabled";
+};
+
+&rcx {
+	status = "disabled";
+};
+
+&xtal32m {
+	status = "okay";
+};
+
+&xtal32k {
+	status = "okay";
+};
+
+&sys_clk {
+	clock-src = <&xtal32m>;
+};
+
+&lp_clk {
+	clock-src = <&xtal32k>;
+};
+
+&bt_hci_da1469x {
+	status = "okay";
+};
