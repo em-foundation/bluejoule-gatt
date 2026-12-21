@@ -1,0 +1,272 @@
+span:
+    offset: 0
+    width: 13000000
+events:
+    -
+        offset: 0
+        width: 150000
+    -
+        offset: 1186250
+        width: 150000
+    -
+        offset: 2399750
+        width: 150000
+    -
+        offset: 3809000
+        width: 150000
+    -
+        offset: 5030500
+        width: 150000
+    -
+        offset: 6262500
+        width: 150000
+    -
+        offset: 7498000
+        width: 150000
+    -
+        offset: 8713750
+        width: 150000
+    -
+        offset: 9921750
+        width: 150000
+    -
+        offset: 11354250
+        width: 150000
+    -
+        offset: 12566250
+        width: 150000
+excluded:
+    -
+        offset: 977750
+        width: 10250
+    -
+        offset: 1013750
+        width: 6000
+    -
+        offset: 1047500
+        width: 6500
+    -
+        offset: 1083500
+        width: 6250
+    -
+        offset: 1117250
+        width: 6250
+    -
+        offset: 1153500
+        width: 7500
+    -
+        offset: 2187750
+        width: 8500
+    -
+        offset: 2223250
+        width: 6250
+    -
+        offset: 2258250
+        width: 6250
+    -
+        offset: 2295750
+        width: 6250
+    -
+        offset: 2333250
+        width: 6250
+    -
+        offset: 2366000
+        width: 6000
+    -
+        offset: 3398000
+        width: 10500
+    -
+        offset: 3436750
+        width: 6000
+    -
+        offset: 3467750
+        width: 6250
+    -
+        offset: 3504000
+        width: 6000
+    -
+        offset: 3536500
+        width: 6500
+    -
+        offset: 3567500
+        width: 6250
+    -
+        offset: 3600000
+        width: 6250
+    -
+        offset: 3637500
+        width: 6250
+    -
+        offset: 3670000
+        width: 6250
+    -
+        offset: 3702500
+        width: 6250
+    -
+        offset: 3737750
+        width: 6250
+    -
+        offset: 3770250
+        width: 6250
+    -
+        offset: 4807500
+        width: 8500
+    -
+        offset: 4845500
+        width: 6250
+    -
+        offset: 4882000
+        width: 6000
+    -
+        offset: 4921750
+        width: 6250
+    -
+        offset: 4959500
+        width: 6000
+    -
+        offset: 4990500
+        width: 6250
+    -
+        offset: 6027750
+        width: 9750
+    -
+        offset: 6061250
+        width: 6250
+    -
+        offset: 6092500
+        width: 6250
+    -
+        offset: 6122500
+        width: 6250
+    -
+        offset: 6161250
+        width: 6250
+    -
+        offset: 6195250
+        width: 6000
+    -
+        offset: 6232750
+        width: 6000
+    -
+        offset: 7257250
+        width: 8500
+    -
+        offset: 7291500
+        width: 6250
+    -
+        offset: 7328000
+        width: 6250
+    -
+        offset: 7361750
+        width: 6250
+    -
+        offset: 7398000
+        width: 6250
+    -
+        offset: 7437000
+        width: 6250
+    -
+        offset: 7467000
+        width: 6000
+    -
+        offset: 8497500
+        width: 9750
+    -
+        offset: 8538500
+        width: 6250
+    -
+        offset: 8571000
+        width: 6250
+    -
+        offset: 8608750
+        width: 6250
+    -
+        offset: 8642500
+        width: 6000
+    -
+        offset: 8678750
+        width: 6250
+    -
+        offset: 9717250
+        width: 8500
+    -
+        offset: 9754500
+        width: 6000
+    -
+        offset: 9791750
+        width: 6000
+    -
+        offset: 9821750
+        width: 6250
+    -
+        offset: 9853000
+        width: 6250
+    -
+        offset: 9888000
+        width: 6250
+    -
+        offset: 10917000
+        width: 10250
+    -
+        offset: 10956750
+        width: 6000
+    -
+        offset: 10995500
+        width: 6500
+    -
+        offset: 11030250
+        width: 6250
+    -
+        offset: 11066500
+        width: 6500
+    -
+        offset: 11098750
+        width: 6750
+    -
+        offset: 11132500
+        width: 6750
+    -
+        offset: 11167500
+        width: 6500
+    -
+        offset: 11206500
+        width: 6250
+    -
+        offset: 11246500
+        width: 6250
+    -
+        offset: 11276500
+        width: 6250
+    -
+        offset: 11315250
+        width: 6250
+    -
+        offset: 12357000
+        width: 8500
+    -
+        offset: 12396250
+        width: 6250
+    -
+        offset: 12430000
+        width: 6250
+    -
+        offset: 12462500
+        width: 6250
+    -
+        offset: 12501250
+        width: 6250
+    -
+        offset: 12536250
+        width: 6750
+event_width: 150000
+sleep:
+    avg: 5.603045469548818e-7
+    std: 4.2968767455259827e-7
+    'off': 2550000
+    width: 100000
+options:
+    - '--gap 15'
+    - '--min-duration 75'
+    - '--sleep-window 100'
+    - '--event-window 150'
+version: 26.2.4
