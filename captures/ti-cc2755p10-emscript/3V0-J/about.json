@@ -40,7 +40,7 @@
     "platform": {
         "moniker": "ti-cc2755p10-emscript",
         "url": "file:///C:/Users/bob/work/PEDS/platforms/ti-cc2755p10-emscript.md",
-        "title": "Texas Instruments CC2755P10 LaunchPad · Zephyr",
+        "title": "Texas Instruments CC2755P10 LaunchPad · EM•Script",
         "factoids": [
             "Board: LP-EM-CC2755P10",
             "MCU: Texas Instruments CC2755P10",
@@ -75,7 +75,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-12-20T19:14:15.112Z",
-        "generated": "2026-12-20T19:30:24.703Z",
+        "generated": "2026-12-30T00:25:55.932Z",
         "duration": 12,
         "sampling_rate": 1000000,
         "sample_count": 12000000,

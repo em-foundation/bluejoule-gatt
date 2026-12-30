@@ -3,7 +3,7 @@
     "schema_version": "1",
     "generator": {
         "name": "EM•Scope",
-        "version": "26.2.3"
+        "version": "26.2.4"
     },
     "units": {
         "time": "s",
@@ -55,9 +55,7 @@
             "Tested host environment: Windows; Python 3.13.5, west 1.5.0",
             "System power management: enabled",
             "Controller TX-power configuration: 0 dBm",
-            "EM2 debugging: disabled with `SL_POWER_MANAGER_INIT_EMU_EM2_DEBUG_ENABLE=0`",
-            "Ordinary GATT; security and automatic PHY/data-length updates disabled",
-            "Serial console and logging disabled"
+            "EM2 debugging: disabled with `SL_POWER_MANAGER_INIT_EMU_EM2_DEBUG_ENABLE=0`"
         ],
         "references": [
             {
@@ -86,7 +84,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-11-01T20:33:51.231Z",
-        "generated": "2026-11-03T18:47:51.922Z",
+        "generated": "2026-12-30T00:25:54.767Z",
         "duration": 12,
         "sampling_rate": 1000000,
         "sample_count": 12000000,

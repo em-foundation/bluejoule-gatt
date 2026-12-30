@@ -1,10 +1,10 @@
 <!-- GENERATED FILE — DO NOT EDIT -->
 
-<h1 align="center">Texas Instruments CC2755P10 LaunchPad · Zephyr</h1>
+<h1 align="center">Texas Instruments CC2755P10 LaunchPad · EM•Script</h1>
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-12-20 @ 19:14:15<br>generated on 2026-12-20 @ 19:30:24</sub></p>
+<p align="right"><sub>captured on 2026-12-20 @ 19:14:15<br>generated on 2026-12-30 @ 00:25:55</sub></p>
 
 ## Activity
 
