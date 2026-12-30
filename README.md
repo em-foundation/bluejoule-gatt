@@ -12,6 +12,28 @@ Public scores and comparisons are maintained on the [BlueJoule website](https://
 
 Release 26.12 includes 15 scored captures: 14 at 3.0 V and one Renesas DA14531 capture at 1.5 V. The two Renesas operating points and the two STM32WBA55 revisions are retained separately.
 
+### Current capture scores
+
+Latest results on this branch, projected at one transaction per 10 seconds. These tables support technical review and may precede the public leaderboard update.
+
+| Capture | EM•eralds |
+| --- | ---: |
+| [nrf-52832-emscript/3V0-J](captures/nrf-52832-emscript/3V0-J/ABOUT.md) | 29.10 |
+| [nrf-52832-zephyr/3V0-J](captures/nrf-52832-zephyr/3V0-J/ABOUT.md) | 26.53 |
+| [nrf-54l15-emscript/3V0-J](captures/nrf-54l15-emscript/3V0-J/ABOUT.md) | 55.99 |
+| [nrf-54l15-flpr-emscript/3V0-J](captures/nrf-54l15-flpr-emscript/3V0-J/ABOUT.md) | 58.61 |
+| [nrf-54l15-zephyr/3V0-J](captures/nrf-54l15-zephyr/3V0-J/ABOUT.md) | 41.41 |
+| [ren-da14531-sdk6/1V5-J](captures/ren-da14531-sdk6/1V5-J/ABOUT.md) | 51.72 |
+| [ren-da14531-sdk6/3V0-J](captures/ren-da14531-sdk6/3V0-J/ABOUT.md) | 51.13 |
+| [sil-efr32xg22e-zephyr/3V0-J](captures/sil-efr32xg22e-zephyr/3V0-J/ABOUT.md) | 26.99 |
+| [stm-wba55-zephyr/3V0-J-v1](captures/stm-wba55-zephyr/3V0-J-v1/ABOUT.md) | 14.21 |
+| [stm-wba55-zephyr/3V0-J-v2](captures/stm-wba55-zephyr/3V0-J-v2/ABOUT.md) | 14.29 |
+| [ti-cc2340r5-emscript/3V0-J](captures/ti-cc2340r5-emscript/3V0-J/ABOUT.md) | 31.47 |
+| [ti-cc2340r5-emscript-B/3V0-J](captures/ti-cc2340r5-emscript-B/3V0-J/ABOUT.md) | 32.29 |
+| [ti-cc2340r5-zephyr/3V0-J](captures/ti-cc2340r5-zephyr/3V0-J/ABOUT.md) | 19.37 |
+| [ti-cc2755p10-emscript/3V0-J](captures/ti-cc2755p10-emscript/3V0-J/ABOUT.md) | 20.88 |
+| [ti-cc2755p10-zephyr/3V0-J](captures/ti-cc2755p10-zephyr/3V0-J/ABOUT.md) | 16.59 |
+
 ## Benchmark Activity
 
 A conforming peripheral shall:
