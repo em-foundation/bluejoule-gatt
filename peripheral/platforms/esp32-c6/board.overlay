@@ -1,0 +1,9 @@
+&rtc_timer {
+	status = "okay";
+	wakeup-source;
+};
+
+/* The RTC timer cannot wake this Zephyr BLE controller for its radio events. */
+&light_sleep {
+	status = "disabled";
+};

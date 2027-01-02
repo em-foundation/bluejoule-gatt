@@ -4,7 +4,7 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-10-01 @ 12:37:39<br>generated on 2026-10-01 @ 12:41:45</sub></p>
+<p align="right"><sub>captured on 2026-10-01 @ 12:37:39<br>generated on 2027-01-02 @ 01:50:38</sub></p>
 
 ## Activity
 
@@ -38,15 +38,18 @@
 - nRF Connect SDK: 3.0.2
 - Toolchain: nRF Connect SDK Toolchain 3.0.2
 - Retained SRAM: default configuration
-- LF clock source: ...
+- LF clock source: LFXO (50 ppm configuration)
 - DC-DC converter: enabled
-- Compiler optimization: ...
+- Compiler optimization: size (`CONFIG_SIZE_OPTIMIZATIONS=y`)
+- Nordic toolchain bundle `66cdf9b75e`; sysbuild; external LF crystal configured at 50 ppm; size optimization.
 
 ### References
 
 - [nRF54L15 product page](https://www.nordicsemi.com/Products/nRF54L15)
 - [nRF54L15 DK](https://www.nordicsemi.com/Products/Development-hardware/nRF54L15-DK)
 - [nRF Connect SDK](https://www.nordicsemi.com/Products/Development-software/nRF-Connect-SDK)
+- [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/nrf-54l15)
+- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral)
 
 ## Power Source
 
@@ -75,7 +78,7 @@
 
 | accounting window | sleep window | event duty | closure residual | floor residual |
 |:---:|:---:|:---:|:---:|:---:|
-| 9.719 s | 0.100 s | 15.433% | 0.002% | -0.7 µA |
+| 9.727 s | 0.100 s | 15.421% | 0.001% | -0.7 µA |
 
 ### 🟠&ensp;1&thinsp;s score
 

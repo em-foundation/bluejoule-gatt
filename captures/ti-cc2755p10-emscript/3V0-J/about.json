@@ -1,0 +1,162 @@
+{
+    "id": "bluejoule-gatt:ti-cc2755p10-emscript:3V0-J",
+    "schema_version": "1",
+    "generator": {
+        "name": "EM•Scope",
+        "version": "27.0.1"
+    },
+    "units": {
+        "time": "s",
+        "current": "A",
+        "voltage": "V",
+        "power": "W",
+        "energy": "J"
+    },
+    "activity": {
+        "moniker": "bluejoule-gatt",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/activities/bluejoule-gatt.md",
+        "title": "BlueJoule-GATT",
+        "factoids": [
+            "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
+            "Role: BLE peripheral",
+            "PHY: LE 1M",
+            "TX power: 0 dBm",
+            "Advertising: connectable advertising used only to establish the connection",
+            "Advertising payload: includes the BlueJoule-GATT service UUID in the primary advertising packet",
+            "Scored window: begins with the connection transaction and excludes preceding advertising energy",
+            "Transaction: connect, link-layer setup, targeted service discovery, targeted characteristic discovery, write `Command`, read `Status`, disconnect, return toward idle or sleep",
+            "Discovery: targeted to the benchmark service and characteristics; full generic GATT enumeration is not required",
+            "Service UUID: `0000b100-0000-1000-8000-00805f9b34fb`",
+            "Status characteristic UUID: `0000b101-0000-1000-8000-00805f9b34fb`",
+            "Status characteristic operation: read",
+            "Command characteristic UUID: `0000b102-0000-1000-8000-00805f9b34fb`",
+            "Command characteristic operation: write",
+            "Handle discovery: benchmark central knows the UUIDs but discovers handles at runtime",
+            "Primary measured quantity: energy per completed BlueJoule-GATT transaction",
+            "Conformance basis: observable behavior, not a canonical source implementation"
+        ],
+        "references": []
+    },
+    "platform": {
+        "moniker": "ti-cc2755p10-emscript",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/platforms/ti-cc2755p10-emscript.md",
+        "title": "Texas Instruments CC2755P10 LaunchPad · EM•Script",
+        "factoids": [
+            "Board: LP-EM-CC2755P10",
+            "MCU: Texas Instruments CC2755P10",
+            "Zephyr board target: `lp_em_cc2755p10`",
+            "Software environment: EM•Script",
+            "EM•Script SDK: 26.12"
+        ],
+        "references": [
+            {
+                "title": "TI board documentation",
+                "url": "https://www.ti.com/tool/LP-EM-CC2755P10"
+            },
+            {
+                "title": "EM•Script project",
+                "url": "https://github.com/em-foundation/emporium"
+            }
+        ]
+    },
+    "power": {
+        "moniker": "bench",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/power/bench.md",
+        "title": "Bench Supply",
+        "factoids": [
+            "Power source: regulated bench supply",
+            "State of charge: not applicable",
+            "Battery model: none"
+        ],
+        "references": []
+    },
+    "capture": {
+        "name": "3V0-J",
+        "subtitle": "Bench supply · 3V0",
+        "device": "JS220",
+        "created": "2026-12-20T19:14:15.112Z",
+        "generated": "2027-01-02T01:50:47.799Z",
+        "duration": 12,
+        "sampling_rate": 1000000,
+        "sample_count": 12000000,
+        "voltage": {
+            "source": "measured",
+            "avg": 2.997490621717534,
+            "min": 2.989492893218994,
+            "max": 3.004706621170044,
+            "std": 0.0011912244829958367,
+            "droop": 0.007997728498539747
+        },
+        "images": [
+            "event-B.png"
+        ]
+    },
+    "events": {
+        "count": 10,
+        "duration_avg": 0.14999999999999997,
+        "duration_std": 2.7755575615628914e-17,
+        "energy_avg": 0.00042918024767184476,
+        "energy_std": 4.676011480783805e-7
+    },
+    "sleep": {
+        "current_avg": 4.846081968610787e-7,
+        "current_std": 0.000054248869231221804,
+        "power_avg": 0.0000014526085252985278
+    },
+    "boundary": {
+        "event_window": {
+            "count": 10,
+            "sample_width": 150000,
+            "duration": 0.15,
+            "first_sample_offset": 1222500,
+            "last_sample_end": 10623500,
+            "duration_total": 1.5,
+            "duration_avg": 0.14999999999999997,
+            "duration_std": 2.7755575615628914e-17
+        },
+        "sleep_window": {
+            "sample_offset": 5672500,
+            "sample_width": 100000,
+            "start": 5.6725,
+            "end": 5.7725,
+            "duration": 0.1
+        },
+        "accounting_scope": {
+            "sample_offset": 722500,
+            "sample_width": 10000000,
+            "start": 0.7225,
+            "end": 10.7225,
+            "duration": 9.68175,
+            "measured_current_avg": 0.00014829627202430628,
+            "measured_power_avg": 0.00044451668462853035
+        },
+        "partition": {
+            "event_count": 10,
+            "event_duration_total": 1.5,
+            "sleep_duration": 8.18175,
+            "sleep_current_avg": 4.846081968610787e-7,
+            "sleep_current_std": 0.000054248869231221804,
+            "event_energy_total": 0.004291802476718448,
+            "modeled_energy": 0.0043036873565203086,
+            "modeled_power_avg": 0.0004445154395145825
+        },
+        "closure_residual": 0.0000028010510987061278,
+        "floor_residual": -4.070782934374444e-7
+    },
+    "measured": {
+        "adv-1s": {
+            "event_energy": 0.00042918024767184476,
+            "energy_per_period": 0.0004304149649183485,
+            "energy_per_day": 37.187852968945315,
+            "emeralds": 2.151240085487218
+        }
+    },
+    "projections": {
+        "adv-10s": {
+            "event_energy": 0.00042918024767184476,
+            "energy_per_period": 0.00044348844164603525,
+            "energy_per_day": 3.8317401358217444,
+            "emeralds": 20.878242564547875
+        }
+    }
+}

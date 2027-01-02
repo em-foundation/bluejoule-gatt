@@ -1,0 +1,6 @@
+board:
+  name: da14695_dk_pro
+  full_name: DA14695 Development Kit Pro
+  vendor: renesas
+  socs:
+    - name: da14695

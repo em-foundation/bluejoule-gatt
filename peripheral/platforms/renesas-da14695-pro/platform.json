@@ -1,0 +1,6 @@
+{
+  "board": "da14695_dk_pro",
+  "environment": "renesas",
+  "loader": "ezflashcli",
+  "no_sysbuild": true
+}

@@ -1,0 +1,192 @@
+{
+    "id": "bluejoule-gatt:ren-da14531-sdk6:3V0-J",
+    "schema_version": "1",
+    "generator": {
+        "name": "EM•Scope",
+        "version": "27.0.1"
+    },
+    "units": {
+        "time": "s",
+        "current": "A",
+        "voltage": "V",
+        "power": "W",
+        "energy": "J"
+    },
+    "activity": {
+        "moniker": "bluejoule-gatt",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/activities/bluejoule-gatt.md",
+        "title": "BlueJoule-GATT",
+        "factoids": [
+            "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
+            "Role: BLE peripheral",
+            "PHY: LE 1M",
+            "TX power: 0 dBm",
+            "Advertising: connectable advertising used only to establish the connection",
+            "Advertising payload: includes the BlueJoule-GATT service UUID in the primary advertising packet",
+            "Scored window: begins with the connection transaction and excludes preceding advertising energy",
+            "Transaction: connect, link-layer setup, targeted service discovery, targeted characteristic discovery, write `Command`, read `Status`, disconnect, return toward idle or sleep",
+            "Discovery: targeted to the benchmark service and characteristics; full generic GATT enumeration is not required",
+            "Service UUID: `0000b100-0000-1000-8000-00805f9b34fb`",
+            "Status characteristic UUID: `0000b101-0000-1000-8000-00805f9b34fb`",
+            "Status characteristic operation: read",
+            "Command characteristic UUID: `0000b102-0000-1000-8000-00805f9b34fb`",
+            "Command characteristic operation: write",
+            "Handle discovery: benchmark central knows the UUIDs but discovers handles at runtime",
+            "Primary measured quantity: energy per completed BlueJoule-GATT transaction",
+            "Conformance basis: observable behavior, not a canonical source implementation"
+        ],
+        "references": []
+    },
+    "platform": {
+        "moniker": "ren-da14531-sdk6",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/platforms/ren-da14531-sdk6.md",
+        "title": "Renesas DA14531-00 Pro Development Kit · SmartBond SDK6",
+        "factoids": [
+            "Board: Renesas DA1453x Pro motherboard (610-01-B)",
+            "Daughterboard: DA14531-00 FCGQFN24 (376-04-F)",
+            "MCU: Renesas DA14531-00 SmartBond TINY",
+            "CPU: 16 MHz Arm Cortex-M0+",
+            "SRAM: 48 KB",
+            "OTP: 32 KB",
+            "Boot flash: 2 Mbit Renesas AT25DF021A SPI flash on the motherboard",
+            "Debug probe: onboard SEGGER J-Link using SWD",
+            "Target supply configurations: 3.0 V Buck or 1.5 V Boost; J4 pins 3–4 select the motherboard Buck configuration",
+            "Current measurement access: daughterboard J2 (VH+ / VH−) for high-rail measurement; motherboard J4 V1 for external 1.5 V supply measurement. Refer to the capture-specific setup.",
+            "Software stack: Renesas SmartBond SDK6 6.0.24.1464 with the DA14531 ROM BLE stack",
+            "Toolchain: GNU Arm Embedded Toolchain 10.3-2021.10 (GCC 10.3.1)",
+            "Build environment: Windows, Python build helper, size optimization and link-time optimization",
+            "Programmer: SmartSnippets Toolbox 5.0.28.4280 via the onboard J-Link",
+            "Boot path: application executes from SRAM; boot from motherboard SPI flash at 3.0 V Buck or load into SRAM via SWD at 1.5 V Boost",
+            "Low-power clock: SDK6 internal RCX oscillator (`LP_CLK_RCX20`)",
+            "Application sleep mode: SDK6 extended sleep (`ARCH_EXT_SLEEP_ON`)",
+            "Peripheral: Basic GATT using the native SDK6 build target `renesas-da14531-sdk6`",
+            "Advertising: connectable, channel 37 only, requested TX power 0 dBm",
+            "Current firmware recipe: nominal 30 ms advertising interval with advertising eligible to restart one second after connection establishment and after disconnect",
+            "Benchmark supply (3V0-J): nominal 3.0 V, Buck mode, SPI-flash boot.",
+            "Benchmark supply (1V5-J): nominal 1.5 V, Boost mode, SWD SRAM load; both motherboard J4 shunts removed, external supply through the analyzer to J4 pin 2 (V1), daughterboard J2 shunts fitted, and motherboard J1 V_FL (pins 1–2) open to isolate SPI flash from the boosted rail.",
+            "Record actual voltage, analyzer connection, and firmware revision with each capture."
+        ],
+        "references": [
+            {
+                "title": "DA1453x Pro Development Kit hardware manual",
+                "url": "https://www.renesas.com/en/document/mat/da1453x-pro-development-kit-hardware-user-manual"
+            },
+            {
+                "title": "DA14531 datasheet",
+                "url": "https://www.renesas.com/en/document/dst/da14531-datasheet"
+            },
+            {
+                "title": "DA14531 FCGQFN24 daughterboard schematic",
+                "url": "https://www.renesas.com/en/document/sch/da14531-qfn24-pro-development-kit-daughter-board-schematic"
+            },
+            {
+                "title": "DA14531 product and SDK documentation",
+                "url": "https://www.renesas.com/en/products/da14531"
+            },
+            {
+                "title": "SmartSnippets Toolbox documentation",
+                "url": "https://lpccs-docs.renesas.com/UM-B-139-Getting-Started-with-DA14531-TINY-Module/Software_Development_Tools/Software_Development_Tools.html"
+            }
+        ]
+    },
+    "power": {
+        "moniker": "bench",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/power/bench.md",
+        "title": "Bench Supply",
+        "factoids": [
+            "Power source: regulated bench supply",
+            "State of charge: not applicable",
+            "Battery model: none"
+        ],
+        "references": []
+    },
+    "capture": {
+        "name": "3V0-J",
+        "subtitle": "Bench supply · 3V0",
+        "device": "JS220",
+        "created": "2026-12-21T23:29:41.274Z",
+        "generated": "2027-01-02T01:50:41.250Z",
+        "duration": 13,
+        "sampling_rate": 1000000,
+        "sample_count": 13000000,
+        "voltage": {
+            "source": "measured",
+            "avg": 2.9972521250046493,
+            "min": 2.9816203117370605,
+            "max": 3.007646322250366,
+            "std": 0.0009929597461678925,
+            "droop": 0.01563181326758878
+        },
+        "images": [
+            "event-B.png"
+        ]
+    },
+    "events": {
+        "count": 10,
+        "duration_avg": 0.14999999999999997,
+        "duration_std": 2.7755575615628914e-17,
+        "energy_avg": 0.00015269237607498694,
+        "energy_std": 0.0000032804964179061404
+    },
+    "sleep": {
+        "current_avg": 0.0000010700403578111887,
+        "current_std": 0.000007427277327000699,
+        "power_avg": 0.0000032071807362903205
+    },
+    "boundary": {
+        "event_window": {
+            "count": 10,
+            "sample_width": 150000,
+            "duration": 0.15,
+            "first_sample_offset": 1186250,
+            "last_sample_end": 12716250,
+            "duration_total": 1.5,
+            "duration_avg": 0.14999999999999997,
+            "duration_std": 2.7755575615628914e-17
+        },
+        "sleep_window": {
+            "sample_offset": 2550000,
+            "sample_width": 100000,
+            "start": 2.55,
+            "end": 2.65,
+            "duration": 0.1
+        },
+        "accounting_scope": {
+            "sample_offset": 0,
+            "sample_width": 13000000,
+            "start": 0,
+            "end": 13,
+            "duration": 12.35625,
+            "measured_current_avg": 0.0000421674415412465,
+            "measured_power_avg": 0.0001263864537655104
+        },
+        "partition": {
+            "event_count": 10,
+            "event_duration_total": 1.5,
+            "sleep_duration": 10.85625,
+            "sleep_current_avg": 0.0000010700403578111887,
+            "sleep_current_std": 0.000007427277327000699,
+            "event_energy_total": 0.0015269237607498695,
+            "modeled_energy": 0.0015617417166182213,
+            "modeled_power_avg": 0.00012639285516384189
+        },
+        "closure_residual": 0.00005064940221658524,
+        "floor_residual": -5.09735810856307e-7
+    },
+    "measured": {
+        "adv-1s": {
+            "event_energy": 0.00015269237607498694,
+            "energy_per_period": 0.0001554184797008337,
+            "energy_per_day": 13.428156646152033,
+            "emeralds": 5.957630828124482
+        }
+    },
+    "projections": {
+        "adv-10s": {
+            "event_energy": 0.00015269237607498694,
+            "energy_per_period": 0.00018428310632744661,
+            "energy_per_day": 1.5922060386691386,
+            "emeralds": 50.24475354136253
+        }
+    }
+}
