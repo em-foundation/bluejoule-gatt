@@ -24,7 +24,7 @@ Latest results on this branch, projected at one transaction per 10 seconds. Thes
 | [nrf-54l15-flpr-emscript/3V0-J](captures/nrf-54l15-flpr-emscript/3V0-J/ABOUT.md) | 58.61 |
 | [nrf-54l15-zephyr/3V0-J](captures/nrf-54l15-zephyr/3V0-J/ABOUT.md) | 41.41 |
 | [ren-da14531-sdk6/1V5-J](captures/ren-da14531-sdk6/1V5-J/ABOUT.md) | 51.72 |
-| [ren-da14531-sdk6/3V0-J](captures/ren-da14531-sdk6/3V0-J/ABOUT.md) | 51.13 |
+| [ren-da14531-sdk6/3V0-J](captures/ren-da14531-sdk6/3V0-J/ABOUT.md) | 50.24 |
 | [sil-efr32xg22e-zephyr/3V0-J](captures/sil-efr32xg22e-zephyr/3V0-J/ABOUT.md) | 26.99 |
 | [stm-wba55-zephyr/3V0-J-v1](captures/stm-wba55-zephyr/3V0-J-v1/ABOUT.md) | 14.21 |
 | [stm-wba55-zephyr/3V0-J-v2](captures/stm-wba55-zephyr/3V0-J-v2/ABOUT.md) | 14.29 |

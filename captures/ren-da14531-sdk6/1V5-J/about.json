@@ -3,7 +3,7 @@
     "schema_version": "1",
     "generator": {
         "name": "EM•Scope",
-        "version": "26.2.4"
+        "version": "27.0.1"
     },
     "units": {
         "time": "s",
@@ -14,7 +14,7 @@
     },
     "activity": {
         "moniker": "bluejoule-gatt",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/activities/bluejoule-gatt.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/activities/bluejoule-gatt.md",
         "title": "BlueJoule-GATT",
         "factoids": [
             "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
@@ -39,7 +39,7 @@
     },
     "platform": {
         "moniker": "ren-da14531-sdk6",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/platforms/ren-da14531-sdk6.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/platforms/ren-da14531-sdk6.md",
         "title": "Renesas DA14531-00 Pro Development Kit · SmartBond SDK6",
         "factoids": [
             "Board: Renesas DA1453x Pro motherboard (610-01-B)",
@@ -91,7 +91,7 @@
     },
     "power": {
         "moniker": "bench",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/power/bench.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/power/bench.md",
         "title": "Bench Supply",
         "factoids": [
             "Power source: regulated bench supply",
@@ -105,7 +105,7 @@
         "subtitle": "Bench supply · 1V5",
         "device": "JS220",
         "created": "2026-12-22T01:45:33.439Z",
-        "generated": "2026-12-30T00:48:32.885Z",
+        "generated": "2027-01-02T01:50:38.588Z",
         "duration": 13,
         "sampling_rate": 1000000,
         "sample_count": 13000000,

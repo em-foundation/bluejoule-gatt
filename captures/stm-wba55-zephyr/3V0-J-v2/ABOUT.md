@@ -4,7 +4,7 @@
 <h3 align="center">3V0-J-v2</h3>
 
 
-<p align="right"><sub>captured on 2026-11-02 @ 16:53:56<br>generated on 2026-12-30 @ 00:49:27</sub></p>
+<p align="right"><sub>captured on 2026-11-02 @ 16:53:56<br>generated on 2027-01-02 @ 01:50:44</sub></p>
 
 ## Activity
 
@@ -51,8 +51,8 @@
 
 ### References
 
-- [Platform configuration, support source and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/stm-wba55)
-- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral)
+- [Platform configuration, support source and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/stm-wba55)
+- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral)
 
 ## Power Source
 

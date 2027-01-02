@@ -3,7 +3,7 @@
     "schema_version": "1",
     "generator": {
         "name": "EM•Scope",
-        "version": "26.2.4"
+        "version": "27.0.1"
     },
     "units": {
         "time": "s",
@@ -14,7 +14,7 @@
     },
     "activity": {
         "moniker": "bluejoule-gatt",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/activities/bluejoule-gatt.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/activities/bluejoule-gatt.md",
         "title": "BlueJoule-GATT",
         "factoids": [
             "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
@@ -39,7 +39,7 @@
     },
     "platform": {
         "moniker": "ti-cc2755p10-zephyr",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/platforms/ti-cc2755p10-zephyr.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/platforms/ti-cc2755p10-zephyr.md",
         "title": "Texas Instruments CC2755P10 LaunchPad · Zephyr",
         "factoids": [
             "Board: LP-EM-CC2755P10",
@@ -55,13 +55,13 @@
             },
             {
                 "title": "BlueJoule-GATT platform configuration",
-                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/ti-cc2755p10"
+                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/ti-cc2755p10"
             }
         ]
     },
     "power": {
         "moniker": "bench",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/power/bench.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/power/bench.md",
         "title": "Bench Supply",
         "factoids": [
             "Power source: regulated bench supply",
@@ -75,7 +75,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-11-03T23:43:48.462Z",
-        "generated": "2026-12-30T00:49:41.391Z",
+        "generated": "2027-01-02T01:50:47.799Z",
         "duration": 12,
         "sampling_rate": 1000000,
         "sample_count": 12000000,

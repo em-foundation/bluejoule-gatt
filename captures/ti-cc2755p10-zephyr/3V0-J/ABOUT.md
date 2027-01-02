@@ -4,7 +4,7 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-11-03 @ 23:43:48<br>generated on 2026-12-30 @ 00:49:41</sub></p>
+<p align="right"><sub>captured on 2026-11-03 @ 23:43:48<br>generated on 2027-01-02 @ 01:50:47</sub></p>
 
 ## Activity
 
@@ -38,7 +38,7 @@
 ### References
 
 - [TI board documentation](https://www.ti.com/tool/LP-EM-CC2755P10)
-- [BlueJoule-GATT platform configuration](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/ti-cc2755p10)
+- [BlueJoule-GATT platform configuration](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/ti-cc2755p10)
 
 ## Power Source
 

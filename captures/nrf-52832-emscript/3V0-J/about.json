@@ -3,7 +3,7 @@
     "schema_version": "1",
     "generator": {
         "name": "EM•Scope",
-        "version": "26.2.4"
+        "version": "27.0.1"
     },
     "units": {
         "time": "s",
@@ -14,7 +14,7 @@
     },
     "activity": {
         "moniker": "bluejoule-gatt",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/activities/bluejoule-gatt.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/activities/bluejoule-gatt.md",
         "title": "BlueJoule-GATT",
         "factoids": [
             "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
@@ -39,7 +39,7 @@
     },
     "platform": {
         "moniker": "nrf-52832-emscript",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/platforms/nrf-52832-emscript.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/platforms/nrf-52832-emscript.md",
         "title": "Nordic nRF52 DK · EM•Script",
         "factoids": [
             "MCU: Nordic nRF52832",
@@ -71,7 +71,7 @@
     },
     "power": {
         "moniker": "bench",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/power/bench.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/power/bench.md",
         "title": "Bench Supply",
         "factoids": [
             "Power source: regulated bench supply",
@@ -85,7 +85,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-10-01T12:49:11.113Z",
-        "generated": "2026-12-30T00:42:03.033Z",
+        "generated": "2027-01-02T01:50:35.456Z",
         "duration": 12,
         "sampling_rate": 1000000,
         "sample_count": 12000000,

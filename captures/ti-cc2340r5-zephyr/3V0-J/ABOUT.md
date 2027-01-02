@@ -4,7 +4,7 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-10-08 @ 11:40:53<br>generated on 2026-12-30 @ 00:49:36</sub></p>
+<p align="right"><sub>captured on 2026-10-08 @ 11:40:53<br>generated on 2027-01-02 @ 01:50:47</sub></p>
 
 ## Activity
 
@@ -47,8 +47,8 @@
 - [LP-EM-CC2340R5 Development Kit](https://www.ti.com/tool/LP-EM-CC2340R5)
 - [CC2340R5 SoC](https://www.ti.com/product/CC2340R5)
 - [TI SimpleLink Zephyr](https://github.com/TexasInstruments/simplelink-zephyr/tree/v3.7.0-ti-9.14.02_ea)
-- [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/ti-cc2340r5)
-- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral)
+- [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/ti-cc2340r5)
+- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral)
 
 ## Power Source
 

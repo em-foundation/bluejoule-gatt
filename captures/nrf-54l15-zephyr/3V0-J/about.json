@@ -3,7 +3,7 @@
     "schema_version": "1",
     "generator": {
         "name": "EM•Scope",
-        "version": "26.2.4"
+        "version": "27.0.1"
     },
     "units": {
         "time": "s",
@@ -14,7 +14,7 @@
     },
     "activity": {
         "moniker": "bluejoule-gatt",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/activities/bluejoule-gatt.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/activities/bluejoule-gatt.md",
         "title": "BlueJoule-GATT",
         "factoids": [
             "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
@@ -39,7 +39,7 @@
     },
     "platform": {
         "moniker": "nrf-54l15-zephyr",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/platforms/nrf-54l15-zephyr.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/platforms/nrf-54l15-zephyr.md",
         "title": "Nordic nRF54L15 DK · Zephyr · NCS 3.0.2",
         "factoids": [
             "MCU: Nordic nRF54L15",
@@ -71,17 +71,17 @@
             },
             {
                 "title": "Platform configuration and environment inventory",
-                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/nrf-54l15"
+                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/nrf-54l15"
             },
             {
                 "title": "Common application and build/load instructions",
-                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral"
+                "url": "https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral"
             }
         ]
     },
     "power": {
         "moniker": "bench",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/power/bench.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/power/bench.md",
         "title": "Bench Supply",
         "factoids": [
             "Power source: regulated bench supply",
@@ -95,7 +95,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-10-01T12:37:39.873Z",
-        "generated": "2026-12-30T00:48:30.211Z",
+        "generated": "2027-01-02T01:50:38.755Z",
         "duration": 12,
         "sampling_rate": 1000000,
         "sample_count": 12000000,
@@ -143,24 +143,24 @@
         },
         "accounting_scope": {
             "sample_offset": 147500,
-            "sample_width": 10000000,
+            "sample_width": 10007750,
             "start": 0.1475,
-            "end": 10.1475,
-            "duration": 9.71925,
-            "measured_current_avg": 0.00006143555220772693,
-            "measured_power_avg": 0.00018409851788740632
+            "end": 10.15525,
+            "duration": 9.727,
+            "measured_current_avg": 0.00006138728270212212,
+            "measured_power_avg": 0.0001839538729038151
         },
         "partition": {
             "event_count": 10,
             "event_duration_total": 1.5,
-            "sleep_duration": 8.21925,
+            "sleep_duration": 8.227,
             "sleep_current_avg": 0.0000016517205058783926,
             "sleep_current_std": 0.000004654954815777559,
             "event_energy_total": 0.0017485895497365,
-            "modeled_energy": 0.0017892712669644872,
-            "modeled_power_avg": 0.00018409561097455947
+            "modeled_energy": 0.0017893096260980478,
+            "modeled_power_avg": 0.00018395287612810196
         },
-        "closure_residual": 0.00001578998505915277,
+        "closure_residual": 0.000005418617707920609,
         "floor_residual": -7.470289186038173e-7
     },
     "measured": {

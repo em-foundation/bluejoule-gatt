@@ -3,9 +3,6 @@ span:
     width: 13000000
 events:
     -
-        offset: 0
-        width: 150000
-    -
         offset: 1186250
         width: 150000
     -
@@ -36,6 +33,9 @@ events:
         offset: 12566250
         width: 150000
 excluded:
+    -
+        offset: 0
+        width: 150000
     -
         offset: 977750
         width: 10250

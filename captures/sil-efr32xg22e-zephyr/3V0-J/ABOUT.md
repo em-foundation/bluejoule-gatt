@@ -4,7 +4,7 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-11-01 @ 20:33:51<br>generated on 2026-12-30 @ 00:49:22</sub></p>
+<p align="right"><sub>captured on 2026-11-01 @ 20:33:51<br>generated on 2027-01-02 @ 01:50:41</sub></p>
 
 ## Activity
 
@@ -46,8 +46,8 @@
 
 ### References
 
-- [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral/platforms/sil-efr32xg22e)
-- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/RC-26.11/peripheral)
+- [Platform configuration and environment inventory](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral/platforms/sil-efr32xg22e)
+- [Common application and build/load instructions](https://github.com/em-foundation/bluejoule-gatt/tree/fe00911b13e925da812c09a2e414e9bb8e1add47/peripheral)
 
 ## Power Source
 

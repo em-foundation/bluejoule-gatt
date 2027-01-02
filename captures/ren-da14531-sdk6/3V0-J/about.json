@@ -3,7 +3,7 @@
     "schema_version": "1",
     "generator": {
         "name": "EM•Scope",
-        "version": "26.2.4"
+        "version": "27.0.1"
     },
     "units": {
         "time": "s",
@@ -14,7 +14,7 @@
     },
     "activity": {
         "moniker": "bluejoule-gatt",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/activities/bluejoule-gatt.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/activities/bluejoule-gatt.md",
         "title": "BlueJoule-GATT",
         "factoids": [
             "Activity: Bluetooth Low Energy peripheral connection and GATT transaction",
@@ -39,7 +39,7 @@
     },
     "platform": {
         "moniker": "ren-da14531-sdk6",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/platforms/ren-da14531-sdk6.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/platforms/ren-da14531-sdk6.md",
         "title": "Renesas DA14531-00 Pro Development Kit · SmartBond SDK6",
         "factoids": [
             "Board: Renesas DA1453x Pro motherboard (610-01-B)",
@@ -91,7 +91,7 @@
     },
     "power": {
         "moniker": "bench",
-        "url": "https://github.com/em-foundation/PEDS/blob/7253e64bdf9adb1a9436a9bbc9489d1a1cbb1033/power/bench.md",
+        "url": "https://github.com/em-foundation/PEDS/blob/be597b4601f7d50cb41454407cf493a806b5d064/power/bench.md",
         "title": "Bench Supply",
         "factoids": [
             "Power source: regulated bench supply",
@@ -105,7 +105,7 @@
         "subtitle": "Bench supply · 3V0",
         "device": "JS220",
         "created": "2026-12-21T23:29:41.274Z",
-        "generated": "2026-12-30T00:48:35.477Z",
+        "generated": "2027-01-02T01:50:41.250Z",
         "duration": 13,
         "sampling_rate": 1000000,
         "sample_count": 13000000,
@@ -122,11 +122,11 @@
         ]
     },
     "events": {
-        "count": 11,
+        "count": 10,
         "duration_avg": 0.14999999999999997,
         "duration_std": 2.7755575615628914e-17,
-        "energy_avg": 0.0001495019438865658,
-        "energy_std": 0.000010562760046758913
+        "energy_avg": 0.00015269237607498694,
+        "energy_std": 0.0000032804964179061404
     },
     "sleep": {
         "current_avg": 0.0000010700403578111887,
@@ -135,12 +135,12 @@
     },
     "boundary": {
         "event_window": {
-            "count": 11,
+            "count": 10,
             "sample_width": 150000,
             "duration": 0.15,
-            "first_sample_offset": 0,
+            "first_sample_offset": 1186250,
             "last_sample_end": 12716250,
-            "duration_total": 1.65,
+            "duration_total": 1.5,
             "duration_avg": 0.14999999999999997,
             "duration_std": 2.7755575615628914e-17
         },
@@ -156,37 +156,37 @@
             "sample_width": 13000000,
             "start": 0,
             "end": 13,
-            "duration": 12.50625,
-            "measured_current_avg": 0.00004479892810684186,
-            "measured_power_avg": 0.00013427368246616227
+            "duration": 12.35625,
+            "measured_current_avg": 0.0000421674415412465,
+            "measured_power_avg": 0.0001263864537655104
         },
         "partition": {
-            "event_count": 11,
-            "event_duration_total": 1.65,
+            "event_count": 10,
+            "event_duration_total": 1.5,
             "sleep_duration": 10.85625,
             "sleep_current_avg": 0.0000010700403578111887,
             "sleep_current_std": 0.000007427277327000699,
-            "event_energy_total": 0.0016445213827522237,
-            "modeled_energy": 0.0016793393386205756,
-            "modeled_power_avg": 0.000134280007086103
+            "event_energy_total": 0.0015269237607498695,
+            "modeled_energy": 0.0015617417166182213,
+            "modeled_power_avg": 0.00012639285516384189
         },
-        "closure_residual": 0.00004710245391770639,
+        "closure_residual": 0.00005064940221658524,
         "floor_residual": -5.09735810856307e-7
     },
     "measured": {
         "adv-1s": {
-            "event_energy": 0.0001495019438865658,
-            "energy_per_period": 0.00015222804751241256,
-            "energy_per_day": 13.152503305072445,
-            "emeralds": 6.082492294006639
+            "event_energy": 0.00015269237607498694,
+            "energy_per_period": 0.0001554184797008337,
+            "energy_per_day": 13.428156646152033,
+            "emeralds": 5.957630828124482
         }
     },
     "projections": {
         "adv-10s": {
-            "event_energy": 0.0001495019438865658,
-            "energy_per_period": 0.00018109267413902547,
-            "energy_per_day": 1.56464070456118,
-            "emeralds": 51.12994936587492
+            "event_energy": 0.00015269237607498694,
+            "energy_per_period": 0.00018428310632744661,
+            "energy_per_day": 1.5922060386691386,
+            "emeralds": 50.24475354136253
         }
     }
 }

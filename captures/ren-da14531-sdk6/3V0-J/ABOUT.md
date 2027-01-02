@@ -4,7 +4,7 @@
 <h3 align="center">Bench supply · 3V0</h3>
 
 
-<p align="right"><sub>captured on 2026-12-21 @ 23:29:41<br>generated on 2026-12-30 @ 00:48:35</sub></p>
+<p align="right"><sub>captured on 2026-12-21 @ 23:29:41<br>generated on 2027-01-02 @ 01:50:41</sub></p>
 
 ## Activity
 
@@ -88,19 +88,19 @@
 
 | accounting window | sleep window | event duty | closure residual | floor residual |
 |:---:|:---:|:---:|:---:|:---:|
-| 12.506 s | 0.100 s | 13.193% | 0.005% | -0.5 µA |
+| 12.356 s | 0.100 s | 12.140% | 0.005% | -0.5 µA |
 
 ### 🟠&ensp;1&thinsp;s score
 
 | &emsp;&emsp;event energy (avg)&emsp;&emsp; | &emsp;&emsp;event energy (std)&emsp;&emsp; | &emsp;&emsp;energy per period&emsp;&emsp; | &emsp;&emsp;energy per day&emsp;&emsp; | &emsp;&emsp;&emsp;**EM&bull;eralds**&emsp;&emsp;&emsp;
 |:---:|:---:|:---:|:---:|:---:|
-| 149.5 µJ | 10.6 µJ | 152.2 µJ | 13.2 J | 6.08 |
+| 152.7 µJ |  3.3 µJ | 155.4 µJ | 13.4 J | 5.96 |
 
 ### 🟠&ensp;10&thinsp;s projection
 
 | &emsp;&emsp;event energy (avg)&emsp;&emsp; | &emsp;&emsp;event energy (std)&emsp;&emsp; | &emsp;&emsp;energy per period&emsp;&emsp; | &emsp;&emsp;energy per day&emsp;&emsp; | &emsp;&emsp;&emsp;**EM&bull;eralds**&emsp;&emsp;&emsp;
 |:---:|:---:|:---:|:---:|:---:|
-| 149.5 µJ | 10.6 µJ | 181.1 µJ |  1.6 J | 51.13 |
+| 152.7 µJ |  3.3 µJ | 184.3 µJ |  1.6 J | 50.24 |
 
 ## Typical Event
 
